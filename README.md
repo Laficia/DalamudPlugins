@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json
 | 插件名称 | InternalName | 当前版本 | 入口命令 | 简介与说明 | 独立维护分支 |
 | --- | --- | --- | --- | --- | --- |
 | **RankA helper** | `RankA helper` | `1.0.0.61` | `/hht` `/hhs` `/hh` | 国服 A/S 狩猎车、原生窗口、Sonar 同步与 DR 巡航 · [源码与说明](https://github.com/Laficia/RankA-helper) | [`plugin/ranka-helper`](https://github.com/Laficia/DalamudPlugins/tree/plugin/ranka-helper) |
-| **魔法水桶** | `SrankFlag` | `1.2.14.11` | `/水桶` `/srankflag` | 四大区 S 怪开闸监控、条件订阅与倒计时 · [源码与说明](https://github.com/Laficia/MagicBucket) | [`plugin/magicbucket`](https://github.com/Laficia/DalamudPlugins/tree/plugin/magicbucket) |
+| **魔法水桶** | `SrankFlag` | `1.2.14.12` | `/水桶` `/srankflag` | 四大区 S 怪开闸监控、条件订阅与倒计时 · [源码与说明](https://github.com/Laficia/MagicBucket) | [`plugin/magicbucket`](https://github.com/Laficia/DalamudPlugins/tree/plugin/magicbucket) |
 | **Party Finder** | `PartyFinderScheduleCN` | `0.0.20.0` | `/zm` | 招募助手与排班面板 · [发布与说明](https://github.com/Laficia/RankA-helper) | [`plugin/partyfinder`](https://github.com/Laficia/DalamudPlugins/tree/plugin/partyfinder) |
 | **LuckyStarMOGAI** | `LuckyStarMOGAI` | `0.0.0.14` | `/luckystar` | 原版六项农怪、红玉海三洞循环、S 怪停机与 B 级狩猎巡航 · [源码与说明](https://github.com/Laficia/RankA-helper/blob/source/LuckyStarMOGAI/README.md) | [`plugin/luckystarmogai`](https://github.com/Laficia/DalamudPlugins/tree/plugin/luckystarmogai) |
 | **狩猎模型替换** | `HuntModelSwapCN` | `0.1.0.25` | `/hms` | 本地狩猎外观、头标、体型与技能演示 · [源码与说明](https://github.com/Laficia/HuntModelSwapCN) | [`plugin/huntmodelswap`](https://github.com/Laficia/DalamudPlugins/tree/plugin/huntmodelswap) |
