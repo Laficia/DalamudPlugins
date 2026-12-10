@@ -2,7 +2,7 @@
 
 - 分支名：`plugin/magicbucket`
 - InternalName：`SrankFlag`
-- 当前版本：`1.2.14.10`
+- 当前版本：`1.2.14.11`
 - 源码仓库：https://github.com/Laficia/MagicBucket
 - 单插件订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/plugin/magicbucket/pluginmaster.json`
 - 统一总订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json`
