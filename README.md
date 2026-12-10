@@ -2,7 +2,7 @@
 
 - 分支名：`plugin/ranka-helper`
 - InternalName：`RankA helper`
-- 当前版本：`1.0.0.60`
+- 当前版本：`1.0.0.61`
 - 源码仓库：https://github.com/Laficia/RankA-helper
 - 单插件订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/plugin/ranka-helper/pluginmaster.json`
 - 统一总订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json`
