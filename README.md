@@ -2,7 +2,7 @@
 
 - 分支名：`plugin/partyfinder`
 - InternalName：`PartyFinderScheduleCN`
-- 当前版本：`0.0.20.0`
+- 当前版本：`0.0.21.0`
 - 源码仓库：https://github.com/Laficia/RankA-helper
 - 单插件订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/plugin/partyfinder/pluginmaster.json`
 - 统一总订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json`
