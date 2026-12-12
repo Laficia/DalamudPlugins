@@ -2,7 +2,7 @@
 
 - 分支名：`plugin/luckystarmogai`
 - InternalName：`LuckyStarMOGAI`
-- 当前版本：`0.0.0.14`
+- 当前版本：`0.0.0.15`
 - 源码仓库：https://github.com/Laficia/RankA-helper
 - 单插件订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/plugin/luckystarmogai/pluginmaster.json`
 - 统一总订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json`
