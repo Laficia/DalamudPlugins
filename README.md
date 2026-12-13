@@ -1,10 +1,9 @@
-# 魔法水桶 (SrankFlag) — 插件独立维护分支
+# 魔法水桶 (SrankFlag) 独立订阅已停止更新
 
-- 分支名：`plugin/magicbucket`
-- InternalName：`SrankFlag`
-- 当前版本：`1.2.14.12`
-- 源码仓库：https://github.com/Laficia/MagicBucket
-- 单插件订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/plugin/magicbucket/pluginmaster.json`
-- 统一总订阅地址：`https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json`
+已安装的插件可以继续使用。此订阅只显示换源说明，无需安装提示插件。
 
-本分支仅维护 **魔法水桶 (SrankFlag)** 的独立清单与单插件订阅，合入 `main` 分支后统一发布至总插件库。
+后续更新请在卫月设置的「第三方插件库」添加以下地址并刷新。
+
+https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json
+
+确认主库加载成功后停用旧地址。若安装来源仍为旧库，请先备份并保留配置，再从主库重装。详见[换源步骤](https://github.com/Laficia/DalamudPlugins/blob/main/MIGRATION.md)。
