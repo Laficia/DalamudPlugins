@@ -13,7 +13,7 @@ $hubRepo = 'Laficia/DalamudPlugins'
 
 # Ordered plugin definitions and their isolated maintenance branches
 $pluginSpecs = @(
-    @{ Dir = 'RankA-helper';          Branch = 'plugin/ranka-helper';    Title = 'RankA helper';            InternalName = 'RankA helper' },
+    @{ Dir = 'RankA-helper';          Branch = 'plugin/ranka-helper';    Title = 'RankA/S Helper';          InternalName = 'RankA helper' },
     @{ Dir = 'SrankFlag';             Branch = 'plugin/magicbucket';     Title = '魔法水桶 (SrankFlag)';     InternalName = 'SrankFlag' },
     @{ Dir = 'PartyFinderScheduleCN'; Branch = 'plugin/partyfinder';     Title = 'Party Finder';            InternalName = 'PartyFinderScheduleCN' },
     @{ Dir = 'LuckyStarMOGAI';        Branch = 'plugin/luckystarmogai';  Title = 'LuckyStarMOGAI';          InternalName = 'LuckyStarMOGAI' },
@@ -131,7 +131,7 @@ if (-not $hubExists) {
     if (-not $BootstrapRepo) { throw "Repository $hubRepo does not exist. Re-run with -BootstrapRepo to create it." }
     $created = Invoke-GH POST 'https://api.github.com/user/repos' @{
         name        = 'DalamudPlugins'
-        description = 'FFXIV CN (API 15) Dalamud third-party plugin repository (RankA helper, MagicBucket, Party Finder, LuckyStarMOGAI, HuntModelSwapCN).'
+        description = 'FFXIV CN (API 15) Dalamud third-party plugin repository (RankA/S Helper, MagicBucket, Party Finder, LuckyStarMOGAI, HuntModelSwapCN).'
         private     = $false
         auto_init   = $true
         has_issues  = $true
