@@ -184,9 +184,16 @@ foreach ($spec in $pluginSpecs) {
 
 # 6. Mirror to legacy compatible subscriptions
 if (-not $SkipLegacyMirrors) {
+    # Only the old subscription distributed HuntHelperCN. Never add it to the main catalog.
+    $legacyIndex = Invoke-GH GET 'https://api.github.com/repos/Laficia/RankA-helper/contents/pluginmaster.json?ref=main'
+    if ($legacyIndex.encoding -ne 'base64' -or -not $legacyIndex.content) { throw 'Could not read the original index' }
+    $existing = $utf8.GetString([Convert]::FromBase64String($legacyIndex.content)) | ConvertFrom-Json
+    $notice = @($existing | Where-Object { $_.InternalName -ceq 'HuntHelperCN' })
+    if ($notice.Count -gt 1) { throw 'Duplicate HuntHelperCN entries in the original index' }
+    $legacyText = (ConvertTo-Json -InputObject @($allEntries + $notice) -Depth 20) + "`n"
     $rankACommit = Push-OverlayCommit 'Laficia/RankA-helper' 'main' @(
-        @{ path = 'pluginmaster.json'; mode = '100644'; type = 'blob'; content = $masterText }
-    ) 'Sync legacy pluginmaster.json mirror with Laficia/DalamudPlugins (all 5 plugins)'
+        @{ path = 'pluginmaster.json'; mode = '100644'; type = 'blob'; content = $legacyText }
+    ) 'Sync the active plugins and retain the migration notice in the original subscription'
     Write-Output "Legacy mirror RankA-helper@main: $rankACommit"
 
     $hmsFeed = (ConvertTo-Json -InputObject @($byInternalName['HuntModelSwapCN'].Entry) -Depth 20) + "`n"
