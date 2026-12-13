@@ -1,30 +1,30 @@
 [
-    {
-        "Author":  "PartyFinderScheduleCN",
-        "Name":  "Party Finder",
-        "InternalName":  "PartyFinderScheduleCN",
-        "AssemblyVersion":  "0.0.24.0",
-        "Description":  "招募助手。输入 /zm 打开排班面板。",
-        "ApplicableVersion":  "any",
-        "Tags":  [
-                     "party finder",
-                     "recruitment",
-                     "schedule"
-                 ],
-        "DalamudApiLevel":  15,
-        "LoadRequiredState":  0,
-        "LoadSync":  false,
-        "CanUnloadAsync":  false,
-        "LoadPriority":  0,
-        "Punchline":  "招募助手 · /zm 打开排班面板",
-        "AcceptsFeedback":  true,
-        "RepoUrl":  "https://github.com/Laficia/RankA-helper",
-        "DownloadLinkInstall":  "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.24/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.24/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.24/latest.zip",
-        "LastUpdate":  1797114990,
-        "IsHide":  false,
-        "IsTestingExclusive":  false,
-        "Changelog":  "修复手动结束再重开招募后沿用旧计时的问题。独立续期按当前招募剩余 5 分钟触发，打开编辑窗与提交前均核对编号和余量。减少手动新开招募时的重复弹窗。留言和直发预设标红屏蔽词，自动加符号并复查两行、192 字节限制，保留原文。"
-    }
+  {
+    "Author": "Laficia",
+    "Name": "旧库已停更，请迁移到主库",
+    "InternalName": "LaficiaRepoNotice",
+    "AssemblyVersion": "1.0.0.1",
+    "Description": "主库地址\nhttps://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json\n\n1. 在卫月设置的「第三方插件库」中添加上面的地址，保存并刷新。\n2. 确认主库能加载后，停用旧地址。\n3. 如插件仍绑定旧库，请备份并保留配置，卸载旧来源的插件后从主库重装。\n\n已使用主库的玩家无需操作。点击项目主页可查看换源步骤，无需安装本提示。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Laficia/DalamudPlugins/blob/main/MIGRATION.md",
+    "Tags": [
+      "旧库",
+      "迁移",
+      "Laficia",
+      "主库"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "无需安装此提示。展开查看主库地址，原插件可继续使用。",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Laficia/DalamudPlugins/releases/download/notice-v1.0.0.1/LaficiaRepoNotice.zip",
+    "DownloadLinkUpdate": "https://github.com/Laficia/DalamudPlugins/releases/download/notice-v1.0.0.1/LaficiaRepoNotice.zip",
+    "DownloadLinkTesting": "https://github.com/Laficia/DalamudPlugins/releases/download/notice-v1.0.0.1/LaficiaRepoNotice.zip",
+    "LastUpdate": 1797155677,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
 ]
