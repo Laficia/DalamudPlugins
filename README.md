@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json
 
 | 插件名称 | 内部名 | 当前版本 | 入口命令 | 简介与说明 |
 | --- | --- | --- | --- | --- |
-| **RankA/S Helper** | `RankA helper` | `1.0.0.72` | `/hht` `/hhs` `/hh` | 跨服自动找A怪，S车一键报点 · [源码与说明](https://github.com/Laficia/RankA-helper) |
+| **RankA/S Helper** | `RankA helper` | `1.0.0.73` | `/hht` `/hhs` `/hh` | 跨服自动找A怪，S车一键报点 · [源码与说明](https://github.com/Laficia/RankA-helper) |
 | **魔法水桶** | `SrankFlag` | `1.2.14.12` | `/水桶` `/srankflag` | 四大区 S 怪开闸监控、条件订阅与倒计时 · [源码与说明](https://github.com/Laficia/MagicBucket) |
 | **Party Finder** | `PartyFinderScheduleCN` | `0.0.24.0` | `/zm` | 招募助手与排班面板 · [发布与说明](https://github.com/Laficia/RankA-helper) |
 | **LuckyStarMOGAI** | `LuckyStarMOGAI` | `0.0.0.16` | `/luckystar` | 原版六项农怪、红玉海三洞循环、S 怪停机与 B 级狩猎巡航 · [源码与说明](https://github.com/Laficia/RankA-helper/blob/source/LuckyStarMOGAI/README.md) |
