@@ -1,5 +1,0 @@
-<Project>
-  <PropertyGroup Condition="$([MSBuild]::IsOSPlatform('Windows'))">
-    <DALAMUD_HOME>$(APPDATA)\XIVLauncherCN\addon\Hooks\dev</DALAMUD_HOME>
-  </PropertyGroup>
-</Project>
