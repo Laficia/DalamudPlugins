@@ -78,7 +78,7 @@
     "Author": "PartyFinderScheduleCN",
     "Name": "Party Finder",
     "InternalName": "PartyFinderScheduleCN",
-    "AssemblyVersion": "0.0.25.0",
+    "AssemblyVersion": "0.0.26.0",
     "Description": "招募助手。输入 /zm 打开排班面板。",
     "ApplicableVersion": "any",
     "Tags": [
@@ -94,13 +94,13 @@
     "Punchline": "招募助手 · /zm 打开排班面板",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Laficia/RankA-helper",
-    "DownloadLinkInstall": "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.25/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.25/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.25/latest.zip",
-    "LastUpdate": 1797693662,
+    "DownloadLinkInstall": "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.26/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.26/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Laficia/RankA-helper/releases/download/partyfinder-v0.0.26/latest.zip",
+    "LastUpdate": 1797697112,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "修复跨服怪物狩猎续期时，招募已撤销但确认框仍在等待的问题。确认后重新读取实际剩余时间。招募编号变化时核对招募者、留言和招募条件，避免误接管其他招募。"
+    "Changelog": "修复自动续期在剩余 5 分钟时卡在招募修改页的问题。遇到手动结束、更换招募或关闭自动续期时，停止旧操作。修复核对倒计时后招募板和详情窗口未收起的问题。"
   },
   {
     "Author": "NiGuangOwO / Laficia",
