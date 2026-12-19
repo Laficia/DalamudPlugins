@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json
 | --- | --- | --- | --- | --- |
 | **RankA/S Helper** | `RankA helper` | `1.0.0.77` | `/hht` `/hhs` `/hh` | 跨服自动找A怪，S车一键报点 · [源码与说明](https://github.com/Laficia/RankA-helper) |
 | **魔法水桶** | `SrankFlag` | `1.2.14.12` | `/水桶` `/srankflag` | 四大区 S 怪开闸监控、条件订阅与倒计时 · [源码与说明](https://github.com/Laficia/MagicBucket) |
-| **Party Finder** | `PartyFinderScheduleCN` | `0.0.26.0` | `/zm` | 招募助手与排班面板 · [发布与说明](https://github.com/Laficia/RankA-helper) |
+| **Party Finder** | `PartyFinderScheduleCN` | `0.0.27.0` | `/zm` | 招募助手与排班面板 · [发布与说明](https://github.com/Laficia/RankA-helper) |
 | **LuckyStarMOGAI** | `LuckyStarMOGAI` | `0.0.0.18` | `/luckystar` | 原版六项农怪、红玉海三洞循环、S 怪停机与 B 级狩猎巡航 · [源码与说明](https://github.com/Laficia/RankA-helper/blob/source/LuckyStarMOGAI/README.md) |
 | **狩猎模型替换** | `HuntModelSwapCN` | `0.1.0.25` | `/hms` | 本地狩猎外观、头标、体型与技能演示 · [源码与说明](https://github.com/Laficia/HuntModelSwapCN) |
 
