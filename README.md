@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json
 | **RankA/S Helper** | `1.0.0.86` | `/hht` `/hhs` `/hh` | 国服 A/S 怪狩猎车、报点宏、Sonar/雀巢同步与自动巡点 | [Laficia/RankAS-Helper](https://github.com/Laficia/RankAS-Helper) |
 | **魔法水桶** | `1.2.14.13` | `/水桶` `/srankflag` | 四大区 S 怪开闸计时、条件提醒、绿点排点图与联机计数 | [Laficia/MagicBucket](https://github.com/Laficia/MagicBucket) |
 | **Party Finder** | `0.0.27.0` | `/zm` | 定时排班招募、自动续期、预设草稿与屏蔽词检查 | [Laficia/PartyFinderScheduleCN](https://github.com/Laficia/PartyFinderScheduleCN) |
-| **LuckyStarMOGAI** | `0.0.0.20` | `/luckystar` | S 怪触发农怪（含红玉海三洞）、进闸查询与 B 怪巡航 | [Laficia/LuckyStarMOGAI](https://github.com/Laficia/LuckyStarMOGAI) |
+| **LuckyStarMOGAI** | `0.0.0.21` | `/luckystar` | S 怪触发农怪（含红玉海三洞）、进闸查询与 B 怪巡航 | [Laficia/LuckyStarMOGAI](https://github.com/Laficia/LuckyStarMOGAI) |
 | **狩猎模型替换** | `0.1.0.25` | `/hms` | 本地替换小怪或木人为狩猎怪外观，支持动作与台词演示 | [Laficia/HuntModelSwapCN](https://github.com/Laficia/HuntModelSwapCN) |
 <!-- PLUGIN_TABLE_END -->
 
