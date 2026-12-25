@@ -27,7 +27,7 @@ $pluginSpecs = @(
         Dir          = 'STrainHelper'
         InternalName = 'STrainHelper'
         Commands     = '`/hhs` `/hh`'
-        Summary      = '纯绿色无自动化 S 怪车头辅助（S 车录制、带车、雷达与点位中心）'
+        Summary      = 'S车助手，减轻车头负担，降低带车门槛'
         RepoSlug     = 'Laficia/STrainHelper'
     },
     @{

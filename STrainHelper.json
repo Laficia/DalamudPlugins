@@ -4,7 +4,7 @@
         "Name":  "S车助手",
         "InternalName":  "STrainHelper",
         "AssemblyVersion":  "1.0.0.1",
-        "Description":  "纯绿色、无自动寻路、无自动跨服与传送的 S 怪车头辅助插件（基于 img02/HuntHelper）。\n输入 /hhs 打开 S 车窗口，/hh 打开狩猎地图。\n支持全服与单服 S/SS 车序管理、车头倒计时与触发人管理、Sonar 与雀巢/熊站击杀核对、狭缝/挂机/奇里格/SS前置点位中心及触发悬浮窗。",
+        "Description":  "S车助手，减轻车头负担，降低带车门槛。",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Laficia/STrainHelper",
         "Tags":  [
@@ -32,13 +32,13 @@
                           "https://raw.githubusercontent.com/Laficia/STrainHelper/main/Images/image4.png"
                       ],
         "IconUrl":  "https://raw.githubusercontent.com/Laficia/STrainHelper/main/Images/icon.png",
-        "Punchline":  "纯绿色无自动化 S 怪车头辅助（S-Train Helper）",
-        "Changelog":  "纯绿色无自动化 S 车助手首发，保留 S 车录制/带车、雷达与点位中心，移除所有自动寻路、跨服与传送。",
+        "Punchline":  "纯绿色S车辅助插件：你的点位记录帮手。",
+        "Changelog":  "",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://github.com/Laficia/STrainHelper/releases/download/v1.0.0.1/latest.zip",
         "DownloadLinkUpdate":  "https://github.com/Laficia/STrainHelper/releases/download/v1.0.0.1/latest.zip",
         "DownloadLinkTesting":  "https://github.com/Laficia/STrainHelper/releases/download/v1.0.0.1/latest.zip",
-        "LastUpdate":  1798197917,
+        "LastUpdate":  1798198851,
         "IsHide":  false,
         "IsTestingExclusive":  false
     }
