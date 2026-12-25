@@ -2,10 +2,10 @@
     "Author":  "NiGuangOwO / Laficia",
     "Name":  "LuckyStarMOGAI",
     "InternalName":  "LuckyStarMOGAI",
-    "AssemblyVersion":  "0.0.0.21",
+    "AssemblyVersion":  "0.0.0.22",
     "Punchline":  "S 怪触发农怪（含红玉海三洞）、进闸查询与 B 怪巡航",
     "Description":  "基于 NiGuangOwO/LuckyStar 的国服定制版，输入 /luckystar 打开。\n包含原版六项农怪与红玉海巨大鳐三洞循环，支持查看农怪 S 怪四大区进闸情况并一键跨服前往，以及野外 B 怪自动巡航。寻路自动适配 Navex / vnavmesh，战斗循环支持 AE、RSR、Wrath 和 Prome。",
-    "Changelog":  "精简顶栏并统一农怪圆角行条与双列设置布局，优化进闸卡顿，刷新默认拉全大区并新增落地自动开农开关（默认关）。",
+    "Changelog":  "进闸手动刷新冷却 5 分钟、缓存有效期调整为 25 分钟并规范请求 UA，新增版本更新检查（旧版停用）与强制启用 Sonar 检测。",
     "ApplicableVersion":  "any",
     "RepoUrl":  "https://github.com/Laficia/LuckyStarMOGAI",
     "Tags":  [
@@ -19,10 +19,10 @@
     "CanUnloadAsync":  false,
     "LoadPriority":  0,
     "AcceptsFeedback":  true,
-    "DownloadLinkInstall":  "https://github.com/Laficia/LuckyStarMOGAI/releases/download/v0.0.0.21/latest.zip",
-    "DownloadLinkUpdate":  "https://github.com/Laficia/LuckyStarMOGAI/releases/download/v0.0.0.21/latest.zip",
-    "DownloadLinkTesting":  "https://github.com/Laficia/LuckyStarMOGAI/releases/download/v0.0.0.21/latest.zip",
-    "LastUpdate":  1797718131,
+    "DownloadLinkInstall":  "https://github.com/Laficia/LuckyStarMOGAI/releases/download/v0.0.0.22/latest.zip",
+    "DownloadLinkUpdate":  "https://github.com/Laficia/LuckyStarMOGAI/releases/download/v0.0.0.22/latest.zip",
+    "DownloadLinkTesting":  "https://github.com/Laficia/LuckyStarMOGAI/releases/download/v0.0.0.22/latest.zip",
+    "LastUpdate":  1798185643,
     "IsHide":  false,
     "IsTestingExclusive":  false
 }

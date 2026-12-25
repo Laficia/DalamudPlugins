@@ -20,7 +20,7 @@ $pluginSpecs = @(
         Dir          = 'RankAS-Helper'
         InternalName = 'RankA helper'
         Commands     = '`/hht` `/hhs` `/hh`'
-        Summary      = '国服 A/S 怪狩猎车、报点宏、Sonar/雀巢同步与自动巡点'
+        Summary      = '国服 A/S 怪狩猎车、报点宏与 Sonar/雀巢同步'
         RepoSlug     = 'Laficia/RankAS-Helper'
     },
     @{
