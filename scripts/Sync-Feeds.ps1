@@ -24,6 +24,13 @@ $pluginSpecs = @(
         RepoSlug     = 'Laficia/RankAS-Helper'
     },
     @{
+        Dir          = 'STrainHelper'
+        InternalName = 'STrainHelper'
+        Commands     = '`/hhs` `/hh`'
+        Summary      = '纯绿色无自动化 S 怪车头辅助（S 车录制、带车、雷达与点位中心）'
+        RepoSlug     = 'Laficia/STrainHelper'
+    },
+    @{
         Dir          = 'MagicBucket'
         InternalName = 'SrankFlag'
         Commands     = '`/水桶` `/srankflag`'
@@ -79,18 +86,32 @@ foreach ($spec in $pluginSpecs) {
 $masterText = ((ConvertTo-Json -InputObject $allEntries -Depth 20) -replace "`r`n", "`n").TrimEnd() + "`n"
 $masterPath = Join-Path $root 'pluginmaster.json'
 
+$sTrainEntry = $allEntries | Where-Object { $_.InternalName -ceq 'STrainHelper' } | Select-Object -First 1
+if ($null -eq $sTrainEntry) { throw 'Missing STrainHelper manifest for standalone feed' }
+$sTrainList = [System.Collections.Generic.List[object]]::new()
+$sTrainList.Add($sTrainEntry)
+$sTrainText = ((ConvertTo-Json -InputObject $sTrainList -Depth 20) -replace "`r`n", "`n").TrimEnd() + "`n"
+if (-not $sTrainText.TrimStart().StartsWith('[')) { throw 'STrainHelper.json must be a JSON array' }
+$sTrainPath = Join-Path $root 'STrainHelper.json'
+
 if ($Check) {
     if (!(Test-Path -LiteralPath $masterPath)) { throw 'Missing local pluginmaster.json' }
+    if (!(Test-Path -LiteralPath $sTrainPath)) { throw 'Missing local STrainHelper.json' }
     $diskText = (([IO.File]::ReadAllText($masterPath, $utf8)) -replace "`r`n", "`n").TrimEnd() + "`n"
     if ($diskText -cne $masterText) {
         throw 'pluginmaster.json differs from plugins/*/manifest.json'
     }
-    Write-Output "CHECK_OK: all $($allEntries.Count) manifests match pluginmaster.json"
+    $diskSTrainText = (([IO.File]::ReadAllText($sTrainPath, $utf8)) -replace "`r`n", "`n").TrimEnd() + "`n"
+    if ($diskSTrainText -cne $sTrainText) {
+        throw 'STrainHelper.json differs from plugins/STrainHelper/manifest.json'
+    }
+    Write-Output "CHECK_OK: all $($allEntries.Count) manifests match pluginmaster.json and STrainHelper.json"
     return
 }
 
-# 2. Write local pluginmaster.json and refresh README.md version table
+# 2. Write local pluginmaster.json, STrainHelper.json and refresh README.md version table
 [IO.File]::WriteAllText($masterPath, $masterText, $utf8)
+[IO.File]::WriteAllText($sTrainPath, $sTrainText, $utf8)
 
 $readmePath = Join-Path $root 'README.md'
 if (Test-Path -LiteralPath $readmePath) {
@@ -103,7 +124,7 @@ if (Test-Path -LiteralPath $readmePath) {
 }
 
 if ($NoPush) {
-    Write-Output 'NOPUSH_OK: rebuilt local pluginmaster.json and README.md'
+    Write-Output 'NOPUSH_OK: rebuilt local pluginmaster.json, STrainHelper.json and README.md'
     return
 }
 

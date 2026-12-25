@@ -10,7 +10,13 @@
 https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json
 ```
 
-> 此前使用的单插件地址与旧版合集地址均已停更，仅保留换源提示。老用户换源请查看 [换源说明](MIGRATION.md)。
+若仅需订阅 **S车助手**（纯绿色无自动化独立版，不显示主库内其他插件），可使用独立单插件库链：
+
+```text
+https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/STrainHelper.json
+```
+
+> 此前使用的旧版合集与各独立源码仓地址已停更，仅保留换源提示。老用户换源请查看 [换源说明](MIGRATION.md)。
 
 ## 插件列表
 
@@ -18,6 +24,7 @@ https://raw.githubusercontent.com/Laficia/DalamudPlugins/main/pluginmaster.json
 | 插件名称 | 版本 | 打开命令 | 简介 | 独立源码仓库 |
 | --- | --- | --- | --- | --- |
 | **RankA/S Helper** | `1.0.0.98` | `/hht` `/hhs` `/hh` | 国服 A/S 怪狩猎车、报点宏与 Sonar/雀巢同步 | [Laficia/RankAS-Helper](https://github.com/Laficia/RankAS-Helper) |
+| **S车助手** | `1.0.0.1` | `/hhs` `/hh` | 纯绿色无自动化 S 怪车头辅助（S 车录制、带车、雷达与点位中心） | [Laficia/STrainHelper](https://github.com/Laficia/STrainHelper) |
 | **魔法水桶** | `1.2.14.13` | `/水桶` `/srankflag` | 四大区 S 怪开闸计时、条件提醒、绿点排点图与联机计数 | [Laficia/MagicBucket](https://github.com/Laficia/MagicBucket) |
 | **Party Finder** | `0.0.27.0` | `/zm` | 定时排班招募、自动续期、预设草稿与屏蔽词检查 | [Laficia/PartyFinderScheduleCN](https://github.com/Laficia/PartyFinderScheduleCN) |
 | **LuckyStarMOGAI** | `0.0.0.22` | `/luckystar` | S 怪触发农怪（含红玉海三洞）、进闸查询与 B 怪巡航 | [Laficia/LuckyStarMOGAI](https://github.com/Laficia/LuckyStarMOGAI) |
