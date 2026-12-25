@@ -6,7 +6,7 @@
         "AssemblyVersion":  "1.0.0.98",
         "Punchline":  "魔改自 HuntHelper（HHT），你开 28 服 A 车，S 车也开。",
         "Description":  "基于 img02/HuntHelper 的国服定制版。输入 /hht 打开 A 车，/hhs 打开 S 车，/hh 打开狩猎地图。\n支持按区服和版本管理车序、导入导出分享码、同步 Sonar 与雀巢播报、自定义报点宏与 S 车带车。",
-        "Changelog":  "大幅降低雀巢与熊站请求频率：取消录制后台定时轮询，改为 25 分钟共享落盘缓存、5 分钟手动冷却、内置 5 张地图静态点位、统一 UA 与限流熔断，并接入 Sonar 本地 A/S 击杀同步。",
+        "Changelog":  "",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Laficia/RankAS-Helper",
         "Tags":  [
@@ -92,7 +92,7 @@
         "AssemblyVersion":  "1.2.14.13",
         "Punchline":  "国服四大区 S 怪开闸计时、条件提醒与绿点排点图",
         "Description":  "输入 /水桶 打开看板，支持同时查看国服四大区的 S 怪开闸时间，按服务器、版本和怪名筛选。\n可在悬浮窗查看天气、时间与月相等触发条件，点击绿点地图直接插旗，并支持触发计数与共享联机。",
-        "Changelog":  "同步主站多区开闸计时与绿点排点数据，支持同时勾选多个大区查看。",
+        "Changelog":  "",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Laficia/MagicBucket",
         "Tags":  [
@@ -124,7 +124,7 @@
         "AssemblyVersion":  "0.0.27.0",
         "Punchline":  "定时排班招募、自动续期与屏蔽词检查（/zm）",
         "Description":  "国服招募助手，输入 /zm 打开面板。\n支持按北京时间定时开关招募、自动续期当前招募、保存直发与草稿预设、防锁位、一键锁驯兽师，以及屏蔽词标红预览和行数/字节检查。",
-        "Changelog":  "修复自动续期偶发停在编辑页的问题，提交前会重新核对招募编号和剩余时间。",
+        "Changelog":  "",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Laficia/PartyFinderScheduleCN",
         "Tags":  [
@@ -152,7 +152,7 @@
         "AssemblyVersion":  "0.0.0.22",
         "Punchline":  "S 怪触发农怪（含红玉海三洞）、进闸查询与 B 怪巡航",
         "Description":  "基于 NiGuangOwO/LuckyStar 的国服定制版，输入 /luckystar 打开。\n包含原版六项农怪与红玉海巨大鳐三洞循环，支持查看农怪 S 怪四大区进闸情况并一键跨服前往，以及野外 B 怪自动巡航。寻路自动适配 Navex / vnavmesh，战斗循环支持 AE、RSR、Wrath 和 Prome。",
-        "Changelog":  "进闸手动刷新冷却 5 分钟、缓存有效期调整为 25 分钟并规范请求 UA，新增版本更新检查（旧版停用）与强制启用 Sonar 检测。",
+        "Changelog":  "",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Laficia/LuckyStarMOGAI",
         "Tags":  [
@@ -180,7 +180,7 @@
         "AssemblyVersion":  "0.1.0.25",
         "Punchline":  "本地替换小怪或木人为狩猎怪外观，支持动作与台词演示",
         "Description":  "独立于 HHT，输入 /hms 打开。\n可将战斗小怪或木人替换为 S/A/B、SS 及随从外观，或在面前生成本地预览；支持调整体型、旋转、隐藏周围小怪，以及演示技能动作、击倒和 S 怪台词气泡。仅本机显示生效，不影响真实战斗。",
-        "Changelog":  "新增模型击倒演示，支持 /hms down 倒地与 /hms up 提前起身。",
+        "Changelog":  "",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Laficia/HuntModelSwapCN",
         "Tags":  [

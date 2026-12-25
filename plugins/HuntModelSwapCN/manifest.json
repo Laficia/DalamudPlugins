@@ -5,7 +5,7 @@
   "AssemblyVersion": "0.1.0.25",
   "Punchline": "本地替换小怪或木人为狩猎怪外观，支持动作与台词演示",
   "Description": "独立于 HHT，输入 /hms 打开。\n可将战斗小怪或木人替换为 S/A/B、SS 及随从外观，或在面前生成本地预览；支持调整体型、旋转、隐藏周围小怪，以及演示技能动作、击倒和 S 怪台词气泡。仅本机显示生效，不影响真实战斗。",
-  "Changelog": "新增模型击倒演示，支持 /hms down 倒地与 /hms up 提前起身。",
+  "Changelog": "",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Laficia/HuntModelSwapCN",
   "Tags": [

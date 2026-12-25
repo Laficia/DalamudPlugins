@@ -5,7 +5,7 @@
   "AssemblyVersion": "1.2.14.13",
   "Punchline": "国服四大区 S 怪开闸计时、条件提醒与绿点排点图",
   "Description": "输入 /水桶 打开看板，支持同时查看国服四大区的 S 怪开闸时间，按服务器、版本和怪名筛选。\n可在悬浮窗查看天气、时间与月相等触发条件，点击绿点地图直接插旗，并支持触发计数与共享联机。",
-  "Changelog": "同步主站多区开闸计时与绿点排点数据，支持同时勾选多个大区查看。",
+  "Changelog": "",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Laficia/MagicBucket",
   "Tags": [

@@ -5,7 +5,7 @@
   "AssemblyVersion": "0.0.27.0",
   "Punchline": "定时排班招募、自动续期与屏蔽词检查（/zm）",
   "Description": "国服招募助手，输入 /zm 打开面板。\n支持按北京时间定时开关招募、自动续期当前招募、保存直发与草稿预设、防锁位、一键锁驯兽师，以及屏蔽词标红预览和行数/字节检查。",
-  "Changelog": "修复自动续期偶发停在编辑页的问题，提交前会重新核对招募编号和剩余时间。",
+  "Changelog": "",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Laficia/PartyFinderScheduleCN",
   "Tags": [
